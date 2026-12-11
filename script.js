@@ -781,7 +781,63 @@ switch(x){
 // }
 // console.log(sales)
 
-function add(v1,v2){
-  console.log(v1+v2)
-}
-add()
+// function add(...val){
+//  console.log(val)
+// }
+// add(1,2,3,4,5,6,7)
+// greet()
+// function greet(){
+//   console.log("hello")
+// }
+
+// let multiply=(a,b)=>{
+//   return a*b
+// }
+
+//  function score(...val){
+//   let total=0
+//   val.forEach(function(score){
+// total=total+score
+//   })
+//   return total;
+//  }
+//  console.log(score(1,2,3,44,5,5,5,9))
+
+
+// function checkage(age){
+//   if(age<18) return "too young"
+//   return "allowed"
+// }
+// console.log(checkage(7))
+
+// function f(){
+//   return;
+// }
+// console.log(f())
+
+// function hello(val){
+// val()
+// }
+// hello(function(){
+//   console.log("how are you")
+// })
+
+// let total=0
+// function addtotal(num){
+// let newtotal=total
+// newtotal+=num
+// }
+// function outer(){
+//   let count=0
+//   return function(){
+//     count++
+//     console.log(count)
+//   }
+// }
+// const counter=outer()
+// counter()
+// counter()
+
+(function init(){
+  console.log("initialized")
+})()
